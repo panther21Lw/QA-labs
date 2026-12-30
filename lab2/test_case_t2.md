@@ -20,7 +20,7 @@
 
 Attachments:
 <br> arp_table_check.png
-![ARP table in console](attachments/arp_table_check.png)
+![ARP table in console](Attachments/arp_table_check.png)
 
 <br> ping_log.txt
 <br>
@@ -37,8 +37,8 @@ rtt min/avg/max/mdev = 1.061/1.691/2.928/0.726 ms<br>
 <br>
 
 arp-request.png
-![ARP Request selected](attachments/arp_request.png)
+![ARP Request selected](Attachments/arp_request.png)
 <br>
 
 arp-reply.png
-![ARP Reply selected](attachments/arp_reply.png)
+![ARP Reply selected](Attachments/arp_reply.png)

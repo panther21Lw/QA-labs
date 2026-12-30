@@ -17,4 +17,4 @@
 |На PC1 перевірити захоплені пакети у Wireshark.|У Wireshark відсутній ARP-Request на пошук 192.168.69.55 перед першим пакетом ICMP.<br>У Wireshark зафіксовано ICMP Echo request та Echo reply.|
 
 Attachments: arp_table_check.png
-![ARP table in console](attachments/arp_table_check.png)
+![ARP table in console](Attachments/arp_table_check.png)
